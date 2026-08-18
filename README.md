@@ -1,5 +1,7 @@
 # 🔥 Heat Transfer Analyser (Streamlit & Thermal Engineering Workbench)
 
+## 🚀 Live App
+[Click here to view the live Heat Transfer Analyser](https://heat-exchanger-hammink.streamlit.app/)
 An academic-grade, production-ready interactive Heat Transfer Simulation Application built for mechanical, chemical, and thermal systems engineers.
 
 ---
